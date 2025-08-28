@@ -1,0 +1,1 @@
+export type AppointmentInput = { patientName: string; patientEmail?: string; doctorName: string; reason?: string; startISO: string; endISO: string; timezone: string; }; export type Appointment = AppointmentInput & { id: string };
